@@ -128,7 +128,7 @@ In the C implementation, interruptions were handled in a single function, used a
 	    }
     }
     
-The original C implementation passed that function as Argument 3 of the (now deprecated) `AudioSessionInitialize` function. Argument 4 was our `MHAudioBufferPlayer` instance itself. Things are simpler in the Objective-C version. Here are the two methods that replace this function:
+The original C implementation passed that function as Argument 3 of the (now deprecated) `AudioSessionInitialize` function. Argument 4 was our `MHAudioBufferPlayer` instance itself. Things are simpler in the Objective-C version. Here are the two delegate methods that replace this function:
     
     - (void)beginInterruption
     {
