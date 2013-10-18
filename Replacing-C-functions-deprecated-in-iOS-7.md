@@ -142,10 +142,10 @@ The original C implementation passed that function as Argument 3 of the (now dep
     }
 
 ###Conclusion###
-Build and run the application. It should all work as before. For further reading, see Apple's [*Audio Session Programming Guide.*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
+Build and run the application. It should all work as before.
 
 ###Further Reading###
 
-See: "Audio Session Cookbook" from the [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
+See: "Audio Session Cookbook" from Apple's [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
 
 *Copyright © 2013 Mario Diana.*
