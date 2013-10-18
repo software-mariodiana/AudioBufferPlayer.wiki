@@ -1,19 +1,13 @@
-##Re-implementing Audio Sessions in Objective-C##
-
-###Documentation###
-
-See: "Audio Session Cookbook" from the [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
-
-###Original Project###
-"AudioBufferPlayer" by Matthijs Hollemans  
-[https://github.com/hollance/AudioBufferPlayer](https://github.com/hollance/AudioBufferPlayer)
-
 ###Description###
 In iOS 7 Apple deprecated several methods from its Audio Session C implementation, methods that dealt with initializing and configuring an application's Audio Session. Apple doesn't offer any substitute methods as part of the in-line popup documentation, because the deprecation doesn't involve merely substituting new methods for old. Rather, the reimplementation takes the older C code system and replaces it with a new system written in Objective-C. 
 
 Since I wasn't able to find any example code, after searching Stack Overflow, I—horror of horrors—was forced to read Apple's documentation. Once I got a handle on Mr. Hollemans' code and found the corresponding section in Apple's documentation that dealt with the Objective-C system's handling of initializing, configuring, and so forth, it wasn't that difficult to figure out how to update the code. 
 
 These notes are meant to document what I learned.
+
+###Original Project###
+"AudioBufferPlayer" by Matthijs Hollemans  
+[https://github.com/hollance/AudioBufferPlayer](https://github.com/hollance/AudioBufferPlayer)
 
 ###Preliminaries###
 After downloading the project from Github, I followed all of Xcode's recommendations for updating the project, including fixing any ARC requirements.
@@ -149,5 +143,9 @@ The original C implementation passed that function as Argument 3 of the (now dep
 
 ###Conclusion###
 Build and run the application. It should all work as before. For further reading, see Apple's [*Audio Session Programming Guide.*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
+
+###Further Reading###
+
+See: "Audio Session Cookbook" from the [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
 
 *Copyright © 2013 Mario Diana.*
