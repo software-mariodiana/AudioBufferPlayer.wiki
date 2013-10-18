@@ -142,7 +142,7 @@ The original C implementation passed that function as Argument 3 of the (now dep
     }
 
 ###Conclusion###
-Build and run the application. It should all work as before.
+Build and run the application. It should all work as before. The code for the entire project, with the above changes, can be downloaded [here.](https://github.com/software-mariodiana/AudioBufferPlayer/tree/Lab)
 
 ###Further Reading###
 
