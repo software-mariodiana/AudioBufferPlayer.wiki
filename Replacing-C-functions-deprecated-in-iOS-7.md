@@ -146,6 +146,6 @@ Build and run the application. It should all work as before. The code for the en
 
 ###Further Reading###
 
-See: "Audio Session Cookbook" from Apple's [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Cookbook/Cookbook.html)
+See: Apple's [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Introduction/Introduction.html)
 
 *Copyright © 2013 Mario Diana.*
