@@ -30,7 +30,7 @@ The `MHAudioBufferPlayer` instance is created in the view controller's `setupAud
 
     [[AVAudioSession sharedInstance] setDelegate:_player];
     
-####2. Replacing Deprecated C Functions####
+#### 2. Replacing Deprecated C Functions
 
 There were four spots in the original code that were flagged as deprecated. These four spots appeared involved three C functions in all. The three functions were:
 
@@ -108,7 +108,7 @@ The reimplemented `tearDownAudioSession` method is even simpler:
     
 Essentially, we use the same `setActive:error:` method, only passing `NO` to deactivate the session, rather than `YES` to activate it.
 
-####3. Handling Interruptions####
+#### 3. Handling Interruptions
 
 The phone can ring, an email can ding, and so forth. Therefore, our application should be able to handle potential interruptions. More or less what goes on is that the phone takes control of the Audio Session, taking it away from us, does whatever it needs to do, and when it's finished hands the Audio Session back to us.
 
@@ -141,10 +141,10 @@ The original C implementation passed that function as Argument 3 of the (now dep
         [self start];
     }
 
-###Conclusion###
+### Conclusion
 Build and run the application. It should all work as before. The code for the entire project, with the above changes, can be downloaded [here.](https://github.com/software-mariodiana/AudioBufferPlayer/tree/Lab)
 
-###Further Reading###
+### Further Reading
 
 See: Apple's [*Audio Session Programming Guide*](https://developer.apple.com/library/ios/documentation/Audio/Conceptual/AudioSessionProgrammingGuide/Introduction/Introduction.html)
 
