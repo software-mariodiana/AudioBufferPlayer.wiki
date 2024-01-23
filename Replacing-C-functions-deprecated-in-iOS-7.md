@@ -5,16 +5,16 @@ Since I wasn't able to find any example code, after searching Stack Overflow, Iâ
 
 These notes are meant to document what I learned.
 
-###Original Project###
+### Original Project
 "AudioBufferPlayer" by Matthijs Hollemans  
 [https://github.com/hollance/AudioBufferPlayer](https://github.com/hollance/AudioBufferPlayer)
 
-###Preliminaries###
+### Preliminaries
 After downloading the project from Github, I followed all of Xcode's recommendations for updating the project, including fixing any ARC requirements.
 
-###Moving to Objective-C###
+### Moving to Objective-C
 
-####1. Declarations and a Delegate####
+#### 1. Declarations and a Delegate
 
 Apple's new system involves `AVAudioSession`. This requires adding the `AVFoundation` framework and then importing the needed header:
 
